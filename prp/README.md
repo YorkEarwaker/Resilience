@@ -7,10 +7,14 @@ stub.
 Objectives
 * Individual preparednes
 
+Comments
+* All these items could also be made instead of pruchased
+* Roll your own diy fallbacks as noted in parent repo readme
+
 ## Status
 TODO
 * <todo; consider, electrical goods, food goods, medical goods, for three day disaster scenario >
-* <todo: consider, there are many very low entry crank dynamo radios find uk basic entry level, cost circa £15 >
+* <todo: consider, there are many very low entry crank dynamo radios find uk basic entry level, cost circa £15, FM less power requirements that DAB/DAB+ >
 
 DONE
 * <done: consider, intent to commit>
@@ -19,7 +23,7 @@ DONE
 
 Home
 * Table, Crank dynamo solar radio DAB+ FM, candidate Roberts solarDAB 99, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover >
-* Electrical equipment, Power bank, candidate EcoFlow Delta 3 Series, tbd, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be muck less expensive and usual pattern in UK of three of four hours without power, >
+* Electrical equipment, Power bank, candidate EcoFlow Delta 3 Series, tbd, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be much less expensive and usual pattern in UK of three of four hours without power, >
 * Food, x3 days, water 6 liters, nuts, dry fruit, jars; penut butter, jam,  cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, pending necessary
 * Medical kit, Mere, The Home First Aid Kit, purchased
 * Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, pending necessary
