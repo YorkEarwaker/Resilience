@@ -32,22 +32,32 @@ Home - many of these things can be shared within a family group, some are biolog
 * Medication kit, paracetamol, ibuprofen, prescriptions, purchased <todo: consider, skin glue, >
 * Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, purchased  <todo: consider, this is sex specific, female and male needs will differ, >
 * Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, <todo: consider, this is sex specific, female and male needs will differ, >
+* Inportant information on paper/card, water company phone number, electrical company phone number, gas company phone number, bbc local fm frequency, family mobile numbers, family addresses, 999, 105, pending necessary 
 * Repaire kit, needels, thread, duck tape, wip, pending
 * Headlamp, candidate Nitecore NU25 MCT UL, pending undecided <todo: consider, probably a good thing as it allows hands free work, nice to have >
 * Lantern, candidate Nitecore LR40, pending undecided <todo: consider, probably a good thing as it provides some whole room lighting, nice to have>
 * Gov preparedness handbook, UK <todo: consider, does one exist, where can one be purchased, >
 * ..
 
-Grab bag
+Grab bag - in a zip lock bag to keep dry and protected from the elements
+* Passport, 
+* Important documents, to find gov list of same, 
+* Cash, small notes, circa £50 - £100, or what ever can afforded to put asside for emergencies 
+* Coins, one pound coins, fifty pence coins, twenty pence coins, circa £5 - £10, <todo: consider, suspect this should be recommneded if it is not, find uk gov resource on same, >
+
+Bug out bag - home is no longer habitable and official services are overwhelmed
 * Portable, Crank dynamo solar radio DAB+ FM, candidate August MB290B, purchased,  <info: consider, see many online UK retailer websites >
 * Portable, power bank, 
 * Portable, solar pv, trickle
 * Rations, sealed, 
 * Medical kit, Mere, ?, pending, reuse home hit?
-* Dry bag, 
+* Dry bag,
+* Dry suite, 
 * Flint steel,
-* Whistle, <info: consider, not a pea whistle, >
 * Lighter, 
+* Compase, 
+* Whistle, <info: consider, not a pea whistle, >
+* Torch, 
 * Rope, 
 * Cord, 
 * tarp, 
@@ -66,6 +76,7 @@ Suppliers
 
 Docs
 * Be Ready Checklist, [PDF](https://beready.campaign.gov.uk/wp-content/uploads/sites/252/2026/10/Be-Ready-Checklist_English.pdf), Gov UK, 
+* Ofcom, 3 digit numbers, [WS](https://www.ofcom.org.uk/siteassets/resources/documents/phones-telecoms-and-internet/advice/3-digit.pdf?v=335404), UK emergencyy numbers, Calls to 999, 111, 112, 119, 101 and 105 are free from all phones. Calls to 123 vary according to your phone provider. Ask them for details.
 
 News papers - powerbanks, ecoflow, other manufacturers to find
 * EcoFlow DELTA 3 Series: 2027 Australian Model Comparison and Buying Guide, [WS](https://www.ecoflow.com/au/blog/ecoflow-delta-3-series), EcoFlow, 2026/7/24
