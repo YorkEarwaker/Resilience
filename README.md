@@ -2,6 +2,10 @@
 
 stub.
 
+See also
+* Electrical enginnering, [GH](https://github.com/YorkEarwaker/Electrical-Engineering), roll your own 
+* Hybrid power, [GH](https://github.com/YorkEarwaker/Hybrid-Power), roll your own
+
 ## Notes
 
 Objectives
