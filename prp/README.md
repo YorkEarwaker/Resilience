@@ -8,8 +8,8 @@ Objectives
 * Individual preparednes
 
 Comments
-* All these items could also be made instead of pruchased
-* Roll your own diy fallbacks as noted in parent repo readme
+* Commercial products offer realiability and immediate availability
+* Some of these items could also be made instead of pruchased as a fallback position, roll your own diy fallbacks are possible as noted in parent repo readme, but may suffer from lack of quality control and standards compliance, and may not be as effective as commercial commodity products 
 
 ## Status
 TODO
@@ -22,13 +22,13 @@ DONE
 ## Bill of Materials BoM
 
 Home - many of these things can be shared within a family group, some are biologically sexed focused; hygine kit, some are individual focused; food caloric content for x3 days per person, prescription meds per person,  
-* Crank dynamo solar radio DAB+ FM, candidate Roberts SolarDAB 99, for table/shelf, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover, nice to have when possible, >
-* Power bank, candidate EcoFlow Delta 3 Series, for charging electrical equipment; phone, radio, router, laptop, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be much less expensive and usual pattern in UK of three of four hours without power, >
+* Crank dynamo solar radio DAB+ FM, candidate Roberts SolarDAB 99, for table/shelf, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover, nice to have when possible, >,  <info: consider, see Roberts website under suppliers sub heading below, >
+* Power bank, candidate EcoFlow Delta 3 Series, for charging electrical equipment; phone, radio, router, laptop, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be much less expensive and usual pattern in UK of three of four hours without power, >, <info: consider, see EcoFlow website under suppliers sub heading below, >
 * Food, x3 days, for a single individual, water 9 liters, nuts, dry fruit, jars; penut butter, jam, cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, purchase use replace on a constant basis, wip, replenishment necessary
 * Food tools, manual can opener, small paring knife, purchased <info: consider, already likely owned, >
 * Food utensils, disposable plates bowls cutlery, kitchen roll, pending <info: consider, there may be no clean water for washing up, >
-* Medical kit, Mere, The Home First Aid Kit, purchased
-* Medical kit, additional, tweezers, small scisors, plasters, detol, rubbing alcohol, purchased
+* Medical kit, Mere, The Home First Aid Kit, purchased <info: consider, see Mere website under suppliers sub heading below, >
+* Medical kit, additional, tweezers, small scisors, plasters, detol, rubbing alcohol, face masks, purchased
 * Medication kit, paracetamol, ibuprofen, prescriptions, purchased <todo: consider, skin glue, >
 * Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, purchased  <todo: consider, this is sex specific, female and male needs will differ, >
 * Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, <todo: consider, this is sex specific, female and male needs will differ, >
@@ -39,14 +39,14 @@ Home - many of these things can be shared within a family group, some are biolog
 * ..
 
 Grab bag
-* Portable, Crank dynamo solar radio DAB+ FM, candidate August MB290B, purchased
+* Portable, Crank dynamo solar radio DAB+ FM, candidate August MB290B, purchased,  <info: consider, see many online UK retailer websites >
 * Portable, power bank, 
 * Portable, solar pv, trickle
 * Rations, sealed, 
 * Medical kit, Mere, ?, pending, reuse home hit?
 * Dry bag, 
 * Flint steel,
-* Whistle, 
+* Whistle, <info: consider, not a pea whistle, >
 * Lighter, 
 * Rope, 
 * Cord, 
@@ -58,14 +58,14 @@ Grab bag
 
 Suppliers
 * Mere [WS](https://meresupplies.co.uk/), Medical supplies, 
-* Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio, <info: consider, this is a top of the range product, there are many other less expensive alternatives, >
+* Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio, <info: consider, see home section above, this is a top of the range product, there are many other less expensive alternatives, >
 * EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks
 * ...
 
 ## References
 
 Docs
-Be Ready Checklist, [PDF](https://beready.campaign.gov.uk/wp-content/uploads/sites/252/2026/10/Be-Ready-Checklist_English.pdf), Gov UK, 
+* Be Ready Checklist, [PDF](https://beready.campaign.gov.uk/wp-content/uploads/sites/252/2026/10/Be-Ready-Checklist_English.pdf), Gov UK, 
 
 News papers - powerbanks, ecoflow, other manufacturers to find
 * EcoFlow DELTA 3 Series: 2027 Australian Model Comparison and Buying Guide, [WS](https://www.ecoflow.com/au/blog/ecoflow-delta-3-series), EcoFlow, 2026/7/24
