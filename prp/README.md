@@ -1,6 +1,6 @@
 # Preparedness prp
 
-Emergency scenarios in the UK, and how to manage to cope with difficult condisions, stocking up on essential items, 
+Emergency scenarios in the UK, and how to manage to cope with difficult conditions, stocking up on essential items, 
 
 ## Notes
 
@@ -91,4 +91,5 @@ News papers - powerbanks, ecoflow, other manufacturers to find
 * Delta 3 Series, [WS](https://www.ecoflow.com/uk/delta-3-series-portable-power-station), circa £700
 * Delta 3 Classic, [WS](https://www.ecoflow.com/uk/delta-3-classic-portable-power-station), circa £500 
 * River 2 Series, [WS](https://www.ecoflow.com/uk/river-2-portable-power-station), circa £210 to £500
+
 
