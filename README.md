@@ -1,0 +1,24 @@
+# Resilience 
+
+stub.
+
+## Notes
+
+Objectives
+* Resilience related to AGW project as part of deliverable
+* Resilience related to AGW project as part of project BC DR
+* Resilience related to individual preparednes
+
+## Status
+TODO
+* <todo: consider, home resiliency preparednes project prp/ >
+
+DONE
+* <done: consider, intent to commit>
+
+## References
+
+* Be ready for emergencies [WS](https://beready.campaign.gov.uk/be-ready-for-emergencies/)
+* UK Resilience Academy UKRA [WS](https://ukresilienceacademy.org/), Serco, on behalf of UK gov Cabinet Office
+* ResilienceDirect [WS](https://www.resilience.gov.uk/)
+* UK Government Resilience Action Plan, [WS](https://www.gov.uk/government/publications/uk-government-resilience-action-plan/uk-government-resilience-action-plan-html)
