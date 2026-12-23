@@ -41,11 +41,11 @@ Home - many of these things can be shared within a family group, some are biolog
 * Gov preparedness handbook, UK <todo: consider, does one exist, where can one be purchased, >
 * ..
 
-Grab bag - in a zip lock bag to keep dry and protected from the elements
+Grab bag - in a zip lock bag to keep dry and protected from the elements, need for quick evacuation, fire, flood, storm, ...
 * Passport, 
 * Important documents, to find gov list of same, birth certificate, nhs number, national insurance number, bank details?, 
 * Cash, small notes, circa £50 - £100, or what ever can afforded to put asside for emergencies 
-* Coins, one pound coins, fifty pence coins, twenty pence coins, circa £5 - £10, <todo: consider, suspect this should be recommneded if it is not, find uk gov resource on same, >
+* Coins, one pound coins, fifty pence coins, twenty pence coins, circa £5 - £10, 
 * <todo: consider, missing anything important, memorty stick with digital scans pdf's of passport, drivers licence and imporant docs? > 
 
 Bug out bag - home is no longer habitable and official services are overwhelmed
@@ -63,10 +63,10 @@ Bug out bag - home is no longer habitable and official services are overwhelmed
 * Torch, 
 * Rope, 
 * Cord, 
-* tarp, 
-* sleeping bag, 
-* blanket, 
-* survival guide book
+* Tarp, 
+* Sleeping bag, 
+* Blanket, 
+* Survival guide book
 * ...
 
 Suppliers
@@ -77,7 +77,7 @@ Suppliers
 
 ## Output
 
-Emergency numbers
+### Emergency numbers
 * Brave AI Leo search response,  <todo: confirm these are all valid, and free, add others tbd>
 
 | Number | Purpose | Cost |
@@ -89,13 +89,16 @@ Emergency numbers
 | **119** | NHS track and trace. | Free |
 | **0800 111 999** | National Gas Emergency — gas leak or smell of gas | Free |
 | **0345 988 1188** | Floodline — flood information and reporting (24/7) | Free |
-| **116 123** | Samaritans — emotional support, 24/7 | Free |
 | **159** | Contact your bank safely if you suspect fraud | Free |
 | **123** | Speaking clock | Paid |
+| **116 123** | Samaritans — emotional support, 24/7 | Free |
+| Text SHOUT to **85258** | Shout — free text crisis support | ? |
+| **0800 1111** | Childline — support for under-19s | ? |
+| **0800 555 111** | Crimestoppers — report a crime anonymously | ? |
 
-Note. 112 is Emergency EU. An EU-wide number which also applies in the UK. Same as 999 in UK.
-Note. Paid varies according to phone provider. Ask provider for details.
-
+* Note. 112 is Emergency EU. An EU-wide number which also applies in the UK. Same as 999 in UK.
+* Note. Paid varies according to phone provider. Ask provider for details.
+* Note. For Northern Ireland some numbers differ.
 ## References
 
 Docs - information sheets, booklets
