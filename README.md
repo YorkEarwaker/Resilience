@@ -13,6 +13,10 @@ Objectives
 * Resilience related to AGW project as part of project BC DR
 * Resilience related to individual preparednes
 
+Comments
+* Mostly commercial off the shelf cots products
+* At odds with the purpose of the AGW project for self sufficiency and roll your own
+
 ## Status
 TODO
 * <todo: consider, home resiliency preparednes project prp/ >
