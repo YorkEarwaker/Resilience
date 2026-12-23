@@ -21,14 +21,21 @@ DONE
 
 ## Bill of Materials BoM
 
-Home
-* Table, Crank dynamo solar radio DAB+ FM, candidate Roberts solarDAB 99, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover >
-* Electrical equipment, Power bank, candidate EcoFlow Delta 3 Series, tbd, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be much less expensive and usual pattern in UK of three of four hours without power, >
-* Food, x3 days, water 6 liters, nuts, dry fruit, jars; penut butter, jam,  cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, pending necessary
+Home - many of these things can be shared within a family group, some are biologically sexed focused; hygine kit, some are individual focused; food caloric content for x3 days per person, prescription meds per person,  
+* Crank dynamo solar radio DAB+ FM, candidate Roberts SolarDAB 99, for table/shelf, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover, nice to have when possible, >
+* Power bank, candidate EcoFlow Delta 3 Series, for charging electrical equipment; phone, radio, router, laptop, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be much less expensive and usual pattern in UK of three of four hours without power, >
+* Food, x3 days, for a single individual, water 9 liters, nuts, dry fruit, jars; penut butter, jam, cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, purchase use replace on a constant basis, wip, replenishment necessary
+* Food tools, manual can opener, small paring knife, purchased <info: consider, already likely owned, >
+* Food utensils, disposable plates bowls cutlery, kitchen roll, pending <info: consider, there may be no clean water for washing up, >
 * Medical kit, Mere, The Home First Aid Kit, purchased
-* Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, pending necessary
-* Headlamp, candidate Nitecore NU25 MCT UL, pending undecided
-* Lantern, candidate Nitecore LR40, pending undecided
+* Medical kit, additional, tweezers, small scisors, plasters, detol, rubbing alcohol, purchased
+* Medication kit, paracetamol, ibuprofen, prescriptions, purchased <todo: consider, skin glue, >
+* Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, purchased  <todo: consider, this is sex specific, female and male needs will differ, >
+* Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, <todo: consider, this is sex specific, female and male needs will differ, >
+* Repaire kit, needels, thread, duck tape, wip, pending
+* Headlamp, candidate Nitecore NU25 MCT UL, pending undecided <todo: consider, probably a good thing as it allows hands free work, nice to have >
+* Lantern, candidate Nitecore LR40, pending undecided <todo: consider, probably a good thing as it provides some whole room lighting, nice to have>
+* Gov preparedness handbook, UK <todo: consider, does one exist, where can one be purchased, >
 * ..
 
 Grab bag
@@ -51,14 +58,18 @@ Grab bag
 
 Suppliers
 * Mere [WS](https://meresupplies.co.uk/), Medical supplies, 
-* Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio,
+* Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio, <info: consider, this is a top of the range product, there are many other less expensive alternatives, >
 * EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks
 * ...
 
 ## References
+
+Docs
+Be Ready Checklist, [PDF](https://beready.campaign.gov.uk/wp-content/uploads/sites/252/2026/10/Be-Ready-Checklist_English.pdf), Gov UK, 
 
 News papers - powerbanks, ecoflow, other manufacturers to find
 * EcoFlow DELTA 3 Series: 2027 Australian Model Comparison and Buying Guide, [WS](https://www.ecoflow.com/au/blog/ecoflow-delta-3-series), EcoFlow, 2026/7/24
 * Delta 3 Series, [WS](https://www.ecoflow.com/uk/delta-3-series-portable-power-station), circa £700
 * Delta 3 Classic, [WS](https://www.ecoflow.com/uk/delta-3-classic-portable-power-station), circa £500 
 * River 2 Series, [WS](https://www.ecoflow.com/uk/river-2-portable-power-station), circa £210 to £500
+
