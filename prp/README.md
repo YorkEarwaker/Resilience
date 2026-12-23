@@ -78,19 +78,23 @@ Suppliers
 ## Output
 
 Emergency numbers
-* Brave AI Leo search response
-* <todo: confirm these are all valid, and free, add others tbd>
+* Brave AI Leo search response,  <todo: confirm these are all valid, and free, add others tbd>
 
 | Number | Purpose | Cost |
 |---|---|---|
-| **999** / **112** | Police, fire, ambulance, coastguard — life-threatening emergencies | Free |
-| **101** | Police, non-emergency (report a crime, ASB, general enquiry) | Free |
-| **111** | NHS urgent medical advice (not life-threatening) | Free |
-| **105** | Power cuts — routes to your local electricity network operator | Free |
+| **999** / **112** | Emergency UK. Police, fire, ambulance, coastguard — life-threatening emergencies | Free |
+| **101** | Police non emergency. Police, non-emergency (report a crime, ASB, general enquiry) | Free |
+| **111** | NHS non emergency. NHS urgent medical advice (not life-threatening) | Free |
+| **105** | National power cut service. Power cuts — routes to your local electricity network operator | Free |
+| **119** | NHS track and trace. | Free |
 | **0800 111 999** | National Gas Emergency — gas leak or smell of gas | Free |
 | **0345 988 1188** | Floodline — flood information and reporting (24/7) | Free |
 | **116 123** | Samaritans — emotional support, 24/7 | Free |
 | **159** | Contact your bank safely if you suspect fraud | Free |
+| **123** | Speaking clock | Paid |
+
+Note. 112 is Emergency EU. An EU-wide number which also applies in the UK. Same as 999 in UK.
+Note. Paid varies according to phone provider. Ask provider for details.
 
 ## References
 
