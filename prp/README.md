@@ -10,6 +10,7 @@ Objectives
 ## Status
 TODO
 * <todo; consider, electrical goods, food goods, medical goods, for three day disaster scenario >
+* <todo: consider, there are many very low entry crank dynamo radios find uk basic entry level, cost circa £15 >
 
 DONE
 * <done: consider, intent to commit>
