@@ -80,6 +80,7 @@ Suppliers
 Emergency numbers
 * Brave AI Leo search response
 * <todo: confirm these are all valid, and free, add others tbd>
+
 | Number | Purpose | Cost |
 |---|---|---|
 | **999** / **112** | Police, fire, ambulance, coastguard — life-threatening emergencies | Free |
