@@ -75,6 +75,22 @@ Suppliers
 * EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks, 
 * ...
 
+## Output
+
+Emergency numbers
+* Brave AI Leo search response
+* <todo: confirm these are all valid, and free, add others tbd>
+| Number | Purpose | Cost |
+|---|---|---|
+| **999** / **112** | Police, fire, ambulance, coastguard — life-threatening emergencies | Free |
+| **101** | Police, non-emergency (report a crime, ASB, general enquiry) | Free |
+| **111** | NHS urgent medical advice (not life-threatening) | Free |
+| **105** | Power cuts — routes to your local electricity network operator | Free |
+| **0800 111 999** | National Gas Emergency — gas leak or smell of gas | Free |
+| **0345 988 1188** | Floodline — flood information and reporting (24/7) | Free |
+| **116 123** | Samaritans — emotional support, 24/7 | Free |
+| **159** | Contact your bank safely if you suspect fraud | Free |
+
 ## References
 
 Docs - information sheets, booklets
