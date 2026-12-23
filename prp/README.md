@@ -5,7 +5,7 @@ Emergency scenarios in the UK, and how to manage to cope with difficult conditio
 ## Notes
 
 Objectives
-* Individual preparednes
+* Individual and family preparednes
 
 Comments
 * Commercial products offer realiability and immediate availability
@@ -25,7 +25,7 @@ DONE
 
 Home - many of these things can be shared within a family group, some are biologically sexed focused; hygine kit, some are individual focused; food caloric content for x3 days per person, prescription meds per person,  
 * Crank dynamo solar radio DAB+ FM, candidate Roberts SolarDAB 99, for table/shelf, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover, nice to have when possible, >,  <info: consider, see Roberts website under suppliers sub heading below, >
-* Power bank, candidate EcoFlow Delta 3 Series, for charging electrical equipment; phone, radio, router, laptop, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be much less expensive and usual pattern in UK of three of four hours without power, >, <info: consider, see EcoFlow website under suppliers sub heading below, >
+* Power bank, candidate EcoFlow Delta 3 Series, for charging electrical equipment; phone, radio, router, laptop, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? River 2 Series would be much less expensive and usual pattern in UK of three of four hours without power, >, <info: consider, see EcoFlow website under suppliers sub heading below, >
 * Food, x3 days, for a single individual, water 9 liters, nuts, dry fruit, jars; penut butter, jam, cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, purchase use replace on a constant basis, wip, replenishment necessary
 * Food tools, manual can opener, small paring knife, purchased <info: consider, already likely owned, >
 * Food utensils, disposable plates bowls cutlery, kitchen roll, pending <info: consider, there may be no clean water for washing up, >
