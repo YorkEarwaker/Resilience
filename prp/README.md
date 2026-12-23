@@ -41,9 +41,10 @@ Home - many of these things can be shared within a family group, some are biolog
 
 Grab bag - in a zip lock bag to keep dry and protected from the elements
 * Passport, 
-* Important documents, to find gov list of same, 
+* Important documents, to find gov list of same, birth certificate, nhs number, national insurance number, bank details?, 
 * Cash, small notes, circa £50 - £100, or what ever can afforded to put asside for emergencies 
 * Coins, one pound coins, fifty pence coins, twenty pence coins, circa £5 - £10, <todo: consider, suspect this should be recommneded if it is not, find uk gov resource on same, >
+* <todo: consider, missing anything important, memorty stick with digital scans pdf's of passport, drivers licence and imporant docs? > 
 
 Bug out bag - home is no longer habitable and official services are overwhelmed
 * Portable, Crank dynamo solar radio DAB+ FM, candidate August MB290B, purchased,  <info: consider, see many online UK retailer websites >
