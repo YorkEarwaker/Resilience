@@ -35,7 +35,7 @@ Home - many of these things can be shared within a family group, some are biolog
 * Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, purchased  <todo: consider, this is sex specific, female and male needs will differ, >
 * Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, <todo: consider, this is sex specific, female and male needs will differ, >
 * Inportant information on paper/card, water company phone number, electrical company phone number, gas company phone number, bbc local fm frequency, family mobile numbers, family addresses, 999, 105, pending necessary 
-* Repaire kit, needels, thread, duck tape, wip, pending
+* Repaire kit, needels, thread, gaffer tape, electrical tape, wip, purchased 
 * Headlamp, candidate Nitecore NU25 MCT UL, pending undecided <todo: consider, probably a good thing as it allows hands free work, nice to have >
 * Lantern, candidate Nitecore LR40, pending undecided <todo: consider, probably a good thing as it provides some whole room lighting, nice to have>
 * Gov preparedness handbook, UK <todo: consider, does one exist, where can one be purchased, >
