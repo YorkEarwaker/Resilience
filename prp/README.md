@@ -1,6 +1,6 @@
 # Preparedness prp
 
-stub.
+Emergency scenarios in the UK, and how to manage to cope with difficult condisions, stocking up on essential items, 
 
 ## Notes
 
@@ -10,6 +10,8 @@ Objectives
 Comments
 * Commercial products offer realiability and immediate availability
 * Some of these items could also be made instead of pruchased as a fallback position, roll your own diy fallbacks are possible as noted in parent repo readme, but may suffer from lack of quality control and standards compliance, and may not be as effective as commercial commodity products 
+* Committing this information to print is a learning exercise and knowledge retention effort
+* The content on these pages are notes to self and not recomendations
 
 ## Status
 TODO
@@ -70,14 +72,19 @@ Bug out bag - home is no longer habitable and official services are overwhelmed
 Suppliers
 * Mere [WS](https://meresupplies.co.uk/), Medical supplies, 
 * Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio, <info: consider, see home section above, this is a top of the range product, there are many other less expensive alternatives, >
-* EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks
+* EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks, 
 * ...
 
 ## References
 
-Docs
+Docs - information sheets, booklets
 * Be Ready Checklist, [PDF](https://beready.campaign.gov.uk/wp-content/uploads/sites/252/2026/10/Be-Ready-Checklist_English.pdf), Gov UK, 
-* Ofcom, 3 digit numbers, [WS](https://www.ofcom.org.uk/siteassets/resources/documents/phones-telecoms-and-internet/advice/3-digit.pdf?v=335404), UK emergencyy numbers, Calls to 999, 111, 112, 119, 101 and 105 are free from all phones. Calls to 123 vary according to your phone provider. Ask them for details.
+* Ofcom, 3 digit numbers, [PDF](https://www.ofcom.org.uk/siteassets/resources/documents/phones-telecoms-and-internet/advice/3-digit.pdf?v=335404), Ofcom, UK emergencyy numbers, Calls to 999, 111, 112, 119, 101 and 105 are free from all phones. Calls to 123 vary according to your phone provider. Ask them for details.
+* Preparing for an emergency, [PDF](https://cdn.hfuk.org/general/hf-emergency-booklet.pdf), Second Edition, Hunanity First, 
+
+Docs - web sites
+* Be ready for emergencies, [WS](https://beready.campaign.gov.uk/be-ready-for-emergencies/), Gov UK, 
+* ...
 
 News papers - powerbanks, ecoflow, other manufacturers to find
 * EcoFlow DELTA 3 Series: 2027 Australian Model Comparison and Buying Guide, [WS](https://www.ecoflow.com/au/blog/ecoflow-delta-3-series), EcoFlow, 2026/7/24
