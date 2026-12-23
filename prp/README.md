@@ -17,11 +17,13 @@ DONE
 ## Bill of Materials BoM
 
 Home
-* Table, Crank dynamo solar radio DAB+ FM, candidate Roberts solarDAB 99, pending
-* Electrical equipment, Power bank, candidate EcoFlow Delta 3 Series, tbd, pending
-* Food, x3 days, water 6 liters, nuts, dry fruit, jars; penut butter, jam,  cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, pending
+* Table, Crank dynamo solar radio DAB+ FM, candidate Roberts solarDAB 99, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover >
+* Electrical equipment, Power bank, candidate EcoFlow Delta 3 Series, tbd, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? Would River 2 Series be muck less expensive and usual pattern in UK of three of four hours without power, >
+* Food, x3 days, water 6 liters, nuts, dry fruit, jars; penut butter, jam,  cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, pending necessary
 * Medical kit, Mere, The Home First Aid Kit, purchased
-* Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, pending
+* Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, pending necessary
+* Headlamp, candidate Nitecore NU25 MCT UL, pending undecided
+* Lantern, candidate Nitecore LR40, pending undecided
 * ..
 
 Grab bag
@@ -44,9 +46,14 @@ Grab bag
 
 Suppliers
 * Mere [WS](https://meresupplies.co.uk/), Medical supplies, 
+* Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio,
+* EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks
+* ...
 
 ## References
 
-News papers - ecoflow
+News papers - powerbanks, ecoflow, other manufacturers to find
 * EcoFlow DELTA 3 Series: 2027 Australian Model Comparison and Buying Guide, [WS](https://www.ecoflow.com/au/blog/ecoflow-delta-3-series), EcoFlow, 2026/7/24
-* Delta 3 Series, [WS](https://www.ecoflow.com/uk/delta-3-series-portable-power-station), UK
+* Delta 3 Series, [WS](https://www.ecoflow.com/uk/delta-3-series-portable-power-station), circa £700
+* Delta 3 Classic, [WS](https://www.ecoflow.com/uk/delta-3-classic-portable-power-station), circa £500 
+* River 2 Series, [WS](https://www.ecoflow.com/uk/river-2-portable-power-station), circa £210 to £500
