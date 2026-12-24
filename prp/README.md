@@ -48,7 +48,7 @@ Grab bag - in a zip lock bag to keep dry and protected from the elements, need f
 * Coins, one pound coins, fifty pence coins, twenty pence coins, circa £5 - £10, 
 * <todo: consider, missing anything important, memorty stick with digital scans pdf's of passport, drivers licence and imporant docs? > 
 
-Bug out bag - home is no longer habitable and official services are overwhelmed
+Bug out bag - home is no longer habitable and official services are overwhelmed ... or for a camping break fresh air and exercise
 * Portable, Crank dynamo solar radio DAB+ FM, candidate August MB290B, purchased,  <info: consider, see many online UK retailer websites >
 * Portable, power bank, 
 * Portable, solar pv, trickle
