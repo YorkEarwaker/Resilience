@@ -10,7 +10,7 @@ See also
 
 Objectives
 * Resilience related to AGW project as part of deliverable
-* Resilience related to AGW project as part of project BC DR
+* Resilience related to AGW project as part of project BC DR RM
 * Resilience related to individual preparednes
 
 Comments
@@ -19,10 +19,11 @@ Comments
 
 ## Status
 TODO
-* <todo: consider, home resiliency preparednes project prp/ >
+* <todo: consider, AGW project deliverables solutions for this problem space, >
 
 DONE
 * <done: consider, intent to commit>
+* <done: consider, home resiliency preparednes project prp/, wip >
 
 ## References
 
