@@ -66,6 +66,8 @@ Bug out bag - home is no longer habitable and official services are overwhelmed 
 * Tarp, 
 * Sleeping bag, 
 * Blanket, 
+* Tent, 
+* Bed roll, 
 * Survival guide book
 * ...
 
