@@ -28,8 +28,9 @@ DONE
 ## Bill of Materials BoM
 
 Home - many of these things can be shared within a family group, some are biologically sexed focused; hygine kit, some are individual focused; food caloric content for x3 days per person, prescription meds per person,  
-* Crank dynamo solar radio DAB+ FM, candidate Roberts SolarDAB 99, for table/shelf, pending, <toto: consider, is this necessary given purchase of August MB2908, redundncy failover, nice to have when possible, >,  <info: consider, see Roberts website under suppliers sub heading below, >
+* Crank dynamo solar radio DAB+ FM, candidate Roberts SolarDAB 99, for table/shelf, pending, <todo: consider, is this necessary given purchase of August MB2908, redundncy failover, nice to have when possible, >,  <info: consider, see Roberts website under suppliers sub heading below, >
 * Power bank, candidate EcoFlow Delta 3 Series, for charging electrical equipment; phone, radio, router, laptop, pending necessary <todo: consider is the Delta 3 Series overspeced at this time? River 2 Series would be much less expensive and usual pattern in UK of three of four hours without power, >, <info: consider, see EcoFlow website under suppliers sub heading below, >
+* Gas cylinder, 4kg 9kg other, + camper hob, + gas hob kettle, pending optional, safety considerations first may preclude this fallback option, <todo: consider, is hydrogen economy suffiecitly well developed to purchase and refil hydrogen gas as fuel for cylinder, and assume if hydrogen cylinder will have to be larger due to fact hydrogen not as energy dense as natural gas, > <todo: consider, hydrogen energy density vs natural gas energy density, and total requirements of leters cubed for three day gas cooking independence, assume 441 MJ in a 9kg gas bottle size (LPG gas bottle), assume 432 MJ in 9kg gas bottle size (H2 gas bottle), H2 ~ 48MJ/kg & LPG ~ 49MJ/kg, so close and H2 would do just fine, however per volume H2 cylinder likely larger as H2 must be under greater pressure, saftey concerns with H2 in a cylinder, probably not safe to store in a room as backup gas fallback find UK Gov guidance, > 
 * Food, x3 days, for a single individual, water 9 liters, nuts, dry fruit, jars; penut butter, jam, cereal; oats, mussli, granola, canned; fish, beans, toms, condensed milk, long life; UHT? milk, purchase use replace on a constant basis, wip, replenishment necessary
 * Food tools, manual can opener, small paring knife, purchased <info: consider, already likely owned, >
 * Food utensils, disposable plates bowls cutlery, kitchen roll, pending <info: consider, there may be no clean water for washing up, >
@@ -148,10 +149,15 @@ First aid learning
 Bicycle repair courses
 * <todo: consider, find good bicycle repair course options in london, >
 
-Powerbank products - ecoflow, other manufacturers to find
+Powerbank products - EcoFlow, BLUETTI, Jackery, Anker SOLIX, OUKITEL, PECRON all CN companies with European front office leading providers of power bank products
 * EcoFlow DELTA 3 Series: 2027 Australian Model Comparison and Buying Guide, [WS](https://www.ecoflow.com/au/blog/ecoflow-delta-3-series), EcoFlow, 2026/7/24
 * Delta 3 Series, [WS](https://www.ecoflow.com/uk/delta-3-series-portable-power-station), circa £700
 * Delta 3 Classic, [WS](https://www.ecoflow.com/uk/delta-3-classic-portable-power-station), circa £500 
 * River 2 Series, [WS](https://www.ecoflow.com/uk/river-2-portable-power-station), circa £210 to £500
 
-
+Gas cylinders - sizes, capacity hydrogen H2 vs natural gas LPG CH4?, propane, butane, 
+* Gas bottle sizes gas cylinder sizes, [WS](https://www.elgas.com.au/for-home/gas-bottle-sizes-gas-cylinder-sizes/), ELGAS, 
+* Propane gas bottles, [WS](https://shop.calor.co.uk/gas-bottles/propane-gas-bottles.html), Calor
+* Gas Types & Usage for HOTTAP [WS](https://support.joolca.com/hc/en-us/articles/360001488336-Gas-Types-Usage-for-HOTTAP), joolca
+* Gas Bottles and Cylinders [WS](https://www.flogas.co.uk/shop/category/all-cylinders), Flo Gas 
+* ...
