@@ -37,13 +37,13 @@ Home - many of these things can be shared within a family group, some are biolog
 * Medical kit, additional, tweezers, small scisors, plasters, detol, rubbing alcohol, face masks, purchased
 * Medication kit, paracetamol, ibuprofen, prescriptions, purchased <todo: consider, skin glue, >
 * Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, purchased  <todo: consider, this is sex specific, female and male needs will differ, >
-* Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, purchase, <todo: consider, this is sex specific, female and male needs will differ, >
+* Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, purchased, <todo: consider, this is sex specific, female and male needs will differ, >
 * Inportant information on paper/card, water company phone number, electrical company phone number, gas company phone number, bbc local fm frequency, family mobile numbers, family addresses, 999, 105, wip, pending necessary 
 * Repare kit, needels, thread, gaffer tape, electrical tape, wip, purchased 
 * Headlamp, candidate Nitecore NU25 MCT UL, pending undecided <todo: consider, probably a good thing as it allows hands free work, nice to have >
 * Lantern, candidate Nitecore LR40, pending undecided <todo: consider, probably a good thing as it provides some whole room lighting, nice to have>
-* Gov preparedness handbook, UK, online only, see below <done: consider, does one exist, where can one be purchased, no print from Gov UK, >
-* Gov first aid handbook, UK online only, see below, <done: consider, does one exist, where can one be purchased, no print from Gov UK >
+* Gov preparedness handbook, UK, online only, see below
+* Gov first aid handbook, UK online only, see below
 
 Grab bag - in a zip lock bag to keep dry and protected from the elements, need for quick evacuation, fire, flood, storm, ...
 * Passport, 
@@ -118,25 +118,28 @@ Docs preparedness - web sites
 * Emergency preparedness, [WS](https://hfuk.org/beprepared), Humanists, UK, Simple steps to help your household manage for three days if a storm or a power cut disrupts normal life. Start with our booklet, then watch the short videos below.
 * ...
 
-Doc first aid - iformation sheets, booklets 
-* First Aid Manual, [PDF](https://www.firstresponsetraining.com/wp-content/uploads/2024/03/First-Response-Training-First-Aid-Manual-Mar24.pdf), First Response Training, UK
-* First Aid Manual, [PDF](https://www.basp.org.uk/first-aid-training-courses/first-aid-manual/), BASP, UK
+Doc first aid - information sheets, booklets 
+* First Aid Manual, [PDF](https://www.basp.org.uk/first-aid-training-courses/first-aid-manual/), 2026, BASP, UK
+* Paediatric First Aid, [PDF](https://firstaidtrainingcooperative.co.uk/wp-content/uploads/2026/07/Paediatric_First_Aid_2026.pdf), 2026, FACT, UK
+* First Aid Manual, [PDF](https://www.firstresponsetraining.com/wp-content/uploads/2024/03/First-Response-Training-First-Aid-Manual-Mar24.pdf), 2024, First Response Training, UK, not Resuscitation Council UK 2025 compliant
 
 Books - print
 * First Aid Manual 11th Edition: Written and Authorised by the UK's Leading First Aid Providers (Paperback), [](), <done: consider, email dk.com for new release 12th edition of First Aid Manual, as the Resuscitation Council UK updated its guidelines in 2025, >
 * ...
 
 First aid learning
-* First Aid Advice, [WS](https://www.sja.org.uk/first-aid-advice/), St Johns Abulance, NHS recomended, online
-* NHS Advice, [WS](https://www.nhs.uk/conditions/), NHS, online
-* Emergency care advice [WS](https://www.londonambulance.nhs.uk/our-services/emergency-care/emergency-care-advice/), London Ambulance Service, online
-* First Aid Industry Body, [WS](https://faib.co.uk/), UK
+* First Aid Advice, [WS](https://www.sja.org.uk/first-aid-advice/), St Johns Abulance, UK, NHS recomended, online
+* NHS Advice, [WS](https://www.nhs.uk/conditions/), NHS, UK, online
+* Emergency care advice [WS](https://www.londonambulance.nhs.uk/our-services/emergency-care/emergency-care-advice/), London Ambulance Service, UK, online
+* First aid in work, [WS](https://www.hse.gov.uk/simple-health-safety/firstaid/index.htm), HSE, UK
+* Professional Library, [WS](https://www.resus.org.uk/professional-library), Resusitation Council UK, 
 * Training courses, [WS](https://shop.sja.org.uk/pages/courses), St John Ambulance, UK, 
 * Learn first aid, [WS](https://www.redcross.org.uk/first-aid/learn-first-aid), British Red Cross, UK 
-* St Andrews First Aid, [WS](https://www.firstaid.org.uk/), Scotland
+* St Andrews First Aid, [WS](https://www.firstaid.org.uk/), St Andrews, Scotland
 * Outdoor First Aid Training, [WS](https://www.basp.org.uk/), BASP, UK
-* Professional Library, [WS](https://www.resus.org.uk/professional-library), Resusitation Council UK, 
-* The Federation of First Aid Training Organisations (FOFATO), [WS](https://www.fofato.co.uk/), UK, 
+* First Aid Training Cooperative, [WS](https://firstaidtrainingcooperative.co.uk/), FACT, UK
+* The Federation of First Aid Training Organisations, [WS](https://www.fofato.co.uk/), FOFATO, UK, 
+* First Aid Industry Body, [WS](https://faib.co.uk/), FAIB, UK
 * First Aid Training, Fire Safety Systems & Compliance Solutions, [WS](https://www.sirentraining.co.uk/), Siren Training, UK
 * Geeky Medics [WS](https://app.geekymedics.com/), online
 * Qualsafe shop, [WS](https://shop.qualsafe.org/), UK, buy first aid training things
