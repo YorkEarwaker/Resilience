@@ -53,27 +53,32 @@ Grab bag - in a zip lock bag to keep dry and protected from the elements, need f
 * Coins, one pound coins, fifty pence coins, twenty pence coins, circa £5 - £10, 
 * <todo: consider, missing anything important, memorty stick with digital scans pdf's of passport, drivers licence and imporant docs? > 
 
-Bug out bag - home is no longer habitable and official services are overwhelmed ... or for a camping break fresh air and exercise
-* Portable, Crank dynamo solar radio DAB+ FM, candidate August MB290B, purchased,  <info: consider, see many online UK retailer websites >
-* Portable, power bank, 
-* Portable, solar pv, trickle
-* Rations, sealed, 
-* Medical kit, Mere, ?, pending, reuse home hit?
-* Dry bag,
-* Dry suite, 
-* Flint steel,
-* Lighter, 
-* Compase, 
-* Whistle, <info: consider, not a pea whistle, >
-* Torch, 
-* Rope, 
-* Cord, 
-* Tarp, 
-* Sleeping bag, 
-* Blanket, 
-* Tent, 
-* Bed roll, 
-* Survival guide book
+Bug out bag - home is no longer habitable and official services are overwhelmed ... or for a camping break fresh air and exercise. Max 20% of body weight, circa 30/40lb 14/18kg 
+* Tarp, cover 5 C's water proof 
+* Sleeping bag, cover 5 C's warmth
+* Blanket, cover 5 C's warmth nice to have?
+* Tent, cover 5 C's nice to have?
+* Dry bag, cover 5 C's for things nice to have?
+* Dry suite, cover 5 C's for self nice to have?
+* Water carrier, container 5 C's, canteen? collapsable water bottle? 
+* Knife, cutting tool 5 C's, combustion device 5 C's
+* Flint steel, combustion device 5 C's, signalling 10 C's
+* Lighter, combustion device 5 C's, signalling 10 C's
+* Rations, sealed, fallback food
+* Medical kit, Mere, ?, self/first aid items 10 C's, pending, reuse home kit?
+* Rope, cordage 5 C's
+* Cord, cordage 5 C's
+* Compase, navigation 10 C's
+* Whistle, signalling 10 C's <info: consider, not a pea whistle, >
+* Mirror (polished metal?), signalling 10 C's
+* ? repair 10 C's
+* Bed roll, comfort nice to have? dead weight?
+* Survival guide book, skills not tools, nice to have?
+* Portable electronics, Torch, signalling 10 C's small? chargable usb headlamp?
+* Portable electronics, Solar pv, trickle, to charge mobile phone, torch, 
+* Portable electronics, Mobile phone, signalling 10 C's as torch as internet device as telecoms device
+* Portable electronics, Crank dynamo solar radio DAB+ FM, candidate August MB290B, purchased,  <info: consider, see many online UK retailer websites > <todo: consider, really necessary? dead weight? >
+* Portable electronics, Power bank, dead weight <todo: consier, likely not necessary, >
 * ...
 
 Suppliers
