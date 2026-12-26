@@ -6,6 +6,7 @@ Emergency scenarios in the UK, and how to manage to cope with difficult conditio
 
 Objectives
 * Individual and family preparednes
+* Community preparedness <todo: consider, how to encourage individuals and families in the local community toward preparedness, >
 
 Comments
 * Commercial products offer realiability and immediate availability
@@ -20,6 +21,9 @@ TODO
 
 DONE
 * <done: consider, intent to commit>
+* <done: consider, Gov preparedness handbook, UK, does one exist, where can one be purchased, no print from Gov UK, online only, see below, >
+* <done: consider, Gov first aid handbook, UK, does one exist, where can one be purchased, no print from Gov UK, online only, see below, >
+* <done: consider, a first aid course, which who where when, volunteering with paramedics to gain skills unlikely at users current age to be accepted, listing of courses below references, yet to go on one, >
 
 ## Bill of Materials BoM
 
@@ -33,13 +37,13 @@ Home - many of these things can be shared within a family group, some are biolog
 * Medical kit, additional, tweezers, small scisors, plasters, detol, rubbing alcohol, face masks, purchased
 * Medication kit, paracetamol, ibuprofen, prescriptions, purchased <todo: consider, skin glue, >
 * Hygine kit, x2 TP, hand sanitizer, wet wipes, bin bags, purchased  <todo: consider, this is sex specific, female and male needs will differ, >
-* Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, <todo: consider, this is sex specific, female and male needs will differ, >
-* Inportant information on paper/card, water company phone number, electrical company phone number, gas company phone number, bbc local fm frequency, family mobile numbers, family addresses, 999, 105, pending necessary 
-* Repaire kit, needels, thread, gaffer tape, electrical tape, wip, purchased 
+* Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, purchase, <todo: consider, this is sex specific, female and male needs will differ, >
+* Inportant information on paper/card, water company phone number, electrical company phone number, gas company phone number, bbc local fm frequency, family mobile numbers, family addresses, 999, 105, wip, pending necessary 
+* Repare kit, needels, thread, gaffer tape, electrical tape, wip, purchased 
 * Headlamp, candidate Nitecore NU25 MCT UL, pending undecided <todo: consider, probably a good thing as it allows hands free work, nice to have >
 * Lantern, candidate Nitecore LR40, pending undecided <todo: consider, probably a good thing as it provides some whole room lighting, nice to have>
-* Gov preparedness handbook, UK <todo: consider, does one exist, where can one be purchased, >
-* ..
+* Gov preparedness handbook, UK, online only, see below <done: consider, does one exist, where can one be purchased, no print from Gov UK, >
+* Gov first aid handbook, UK online only, see below, <done: consider, does one exist, where can one be purchased, no print from Gov UK >
 
 Grab bag - in a zip lock bag to keep dry and protected from the elements, need for quick evacuation, fire, flood, storm, ...
 * Passport, 
@@ -101,18 +105,47 @@ Suppliers
 * Note. 112 is Emergency EU. An EU-wide number which also applies in the UK. Same as 999 in UK.
 * Note. Paid varies according to phone provider. Ask provider for details.
 * Note. For Northern Ireland some numbers differ.
+
 ## References
 
-Docs - information sheets, booklets
+Docs preparedness - information sheets, booklets
 * Be Ready Checklist, [PDF](https://beready.campaign.gov.uk/wp-content/uploads/sites/252/2026/10/Be-Ready-Checklist_English.pdf), Gov UK, 
 * Ofcom, 3 digit numbers, [PDF](https://www.ofcom.org.uk/siteassets/resources/documents/phones-telecoms-and-internet/advice/3-digit.pdf?v=335404), Ofcom, UK emergencyy numbers, Calls to 999, 111, 112, 119, 101 and 105 are free from all phones. Calls to 123 vary according to your phone provider. Ask them for details.
-* Preparing for an emergency, [PDF](https://cdn.hfuk.org/general/hf-emergency-booklet.pdf), Second Edition, Hunanity First, 
+* Preparing for an emergency, [PDF](https://cdn.hfuk.org/general/hf-emergency-booklet.pdf), Second Edition, Hunanity First,
 
-Docs - web sites
+Docs preparedness - web sites
 * Be ready for emergencies, [WS](https://beready.campaign.gov.uk/be-ready-for-emergencies/), Gov UK, 
+* Emergency preparedness, [WS](https://hfuk.org/beprepared), Humanists, UK, Simple steps to help your household manage for three days if a storm or a power cut disrupts normal life. Start with our booklet, then watch the short videos below.
 * ...
 
-News papers - powerbanks, ecoflow, other manufacturers to find
+Doc first aid - iformation sheets, booklets 
+* First Aid Manual, [PDF](https://www.firstresponsetraining.com/wp-content/uploads/2024/03/First-Response-Training-First-Aid-Manual-Mar24.pdf), First Response Training, UK
+* First Aid Manual, [PDF](https://www.basp.org.uk/first-aid-training-courses/first-aid-manual/), BASP, UK
+
+Books - print
+* First Aid Manual 11th Edition: Written and Authorised by the UK's Leading First Aid Providers (Paperback), [](), <done: consider, email dk.com for new release 12th edition of First Aid Manual, as the Resuscitation Council UK updated its guidelines in 2025, >
+* ...
+
+First aid learning
+* First Aid Advice, [WS](https://www.sja.org.uk/first-aid-advice/), St Johns Abulance, NHS recomended, online
+* NHS Advice, [WS](https://www.nhs.uk/conditions/), NHS, online
+* Emergency care advice [WS](https://www.londonambulance.nhs.uk/our-services/emergency-care/emergency-care-advice/), London Ambulance Service, online
+* First Aid Industry Body, [WS](https://faib.co.uk/), UK
+* Training courses, [WS](https://shop.sja.org.uk/pages/courses), St John Ambulance, UK, 
+* Learn first aid, [WS](https://www.redcross.org.uk/first-aid/learn-first-aid), British Red Cross, UK 
+* St Andrews First Aid, [WS](https://www.firstaid.org.uk/), Scotland
+* Outdoor First Aid Training, [WS](https://www.basp.org.uk/), BASP, UK
+* Professional Library, [WS](https://www.resus.org.uk/professional-library), Resusitation Council UK, 
+* The Federation of First Aid Training Organisations (FOFATO), [WS](https://www.fofato.co.uk/), UK, 
+* First Aid Training, Fire Safety Systems & Compliance Solutions, [WS](https://www.sirentraining.co.uk/), Siren Training, UK
+* Geeky Medics [WS](https://app.geekymedics.com/), online
+* Qualsafe shop, [WS](https://shop.qualsafe.org/), UK, buy first aid training things
+* NHS e learning hub, [WS](https://learninghub.nhs.uk/), NHS, online, requires NHS email account
+
+Bicycle repair courses
+* <todo: consider, find good bicycle repair course options in london, >
+
+Powerbank products - ecoflow, other manufacturers to find
 * EcoFlow DELTA 3 Series: 2027 Australian Model Comparison and Buying Guide, [WS](https://www.ecoflow.com/au/blog/ecoflow-delta-3-series), EcoFlow, 2026/7/24
 * Delta 3 Series, [WS](https://www.ecoflow.com/uk/delta-3-series-portable-power-station), circa £700
 * Delta 3 Classic, [WS](https://www.ecoflow.com/uk/delta-3-classic-portable-power-station), circa £500 
