@@ -54,7 +54,8 @@ Grab bag - in a zip lock bag to keep dry and protected from the elements, need f
 * <todo: consider, missing anything important, memorty stick with digital scans pdf's of passport, drivers licence and imporant docs? > 
 
 Bug out bag - home is no longer habitable and official services are overwhelmed ... or for a camping break fresh air and exercise. Max 20% of body weight, circa 30/40lb 14/18kg 
-* Tarp, cover 5 C's water proof 
+* Tarp, cover 5 C's water proof
+* Ground sheet, cover 5 C's water proof
 * Sleeping bag, cover 5 C's warmth
 * Blanket, cover 5 C's warmth nice to have?
 * Tent, cover 5 C's nice to have?
