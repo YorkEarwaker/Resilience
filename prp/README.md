@@ -1,6 +1,6 @@
 # Preparedness prp
 
-Emergency scenarios in the UK, and how to manage to cope with difficult conditions, stocking up on essential items, 
+Emergency scenarios in the UK, and how to manage to cope with difficult conditions, stocking up on essential items, extreme weather preparedness, 
 
 ## Notes
 
@@ -24,6 +24,8 @@ DONE
 * <done: consider, Gov preparedness handbook, UK, does one exist, where can one be purchased, no print from Gov UK, online only, see below, >
 * <done: consider, Gov first aid handbook, UK, does one exist, where can one be purchased, no print from Gov UK, online only, see below, >
 * <done: consider, a first aid course, which who where when, volunteering with paramedics to gain skills unlikely at users current age to be accepted, listing of courses below references, yet to go on one, >
+* <done: consider, Suunto MC-2 G Mirror Compass — a mirror/sighting compass, terrain/sighting centric, unfortunately tactical versions are not available to the public, consider second hand market for tactical options, >
+* <done: consider, Silva Expedition Global — a baseplate compass, map centric, >
 
 ## Bill of Materials BoM
 
@@ -69,9 +71,9 @@ Bug out bag - home is no longer habitable and official services are overwhelmed 
 * Medical kit, Mere, ?, self/first aid items 10 C's, pending, reuse home kit?
 * Rope, cordage 5 C's
 * Cord, cordage 5 C's
-* Compass, navigation 10 C's
+* Compass, navigation 10 C's, purchased
 * Whistle, signalling 10 C's <info: consider, not a pea whistle, >
-* Mirror (polished metal?), signalling 10 C's
+* Mirror, signalling 10 C's <todo: consider, Coghlan’s Survival, >
 * ? repair 10 C's
 * Bed roll, cover 5 C's warmth, ground insulation, comfort, nice to have? dead weight?
 * Survival guide book, skills not tools, nice to have?
@@ -86,7 +88,7 @@ Suppliers
 * Mere [WS](https://meresupplies.co.uk/), Medical supplies, 
 * Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio, <info: consider, see home section above, this is a top of the range product, there are many other less expensive alternatives, >
 * EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks, 
-* OS Maps, [WS](https://osmaps.com/), UK scale maps, romer scale 1:125 1:150, harvey scale 1:140
+* OS Maps, [WS](https://osmaps.com/), UK scale maps, romer scale 1:25k 1:50k, harvey scale 1:40k
 * ...
 
 ## Output
@@ -171,8 +173,8 @@ Gas cylinders - sizes, capacity hydrogen H2 vs natural gas LPG CH4?, propane, bu
 * Gas Bottles and Cylinders [WS](https://www.flogas.co.uk/shop/category/all-cylinders), Flo Gas 
 * ...
 
-Compass - 
-* Suunto, [WS](https://www.suunto.com/), FL
-* Silva, [WS](https://silvasweden.uk/), SE
-* BCB International, [WS](https://bcbin.com/#gsc.tab=0), UK
+Compass - USGS 1:24k Europe; romer 1:25k 1:50k, harvey 1:40k
+* Suunto, [WS](https://www.suunto.com/), FL, ome FL?CN?
+* Silva, [WS](https://silvasweden.uk/), SE, ome CN, 
+* BCB International, [WS](https://bcbin.com/#gsc.tab=0), UK, reseller, manufacture ome ?
 * others tbd
