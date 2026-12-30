@@ -25,7 +25,7 @@ DONE
 * <done: consider, Gov first aid handbook, UK, does one exist, where can one be purchased, no print from Gov UK, online only, see below, >
 * <done: consider, a first aid course, which who where when, volunteering with paramedics to gain skills unlikely at users current age to be accepted, listing of courses below references, yet to go on one, >
 * <done: consider, Suunto MC-2 G Mirror Compass — a mirror/sighting compass, terrain/sighting centric, unfortunately tactical versions are not available to the public, consider second hand market for tactical options, >
-* <done: consider, Silva Expedition Global — a baseplate compass, map centric, >
+* <done: consider, Silva Expedition Global — a baseplate compass, map centric, recomended by OS Maps, >
 
 ## Bill of Materials BoM
 
@@ -43,17 +43,18 @@ Home - many of these things can be shared within a family group, some are biolog
 * Grooming kit, x2 disposable razor, hair comb, knit comb, sun screen factor 50, tooth brush, tooth paste, bar of soap, purchased, <todo: consider, this is sex specific, female and male needs will differ, >
 * Inportant information on paper/card, water company phone number, electrical company phone number, gas company phone number, bbc local fm frequency, family mobile numbers, family addresses, 999, 105, wip, pending necessary 
 * Repare kit, needels, thread, gaffer tape, electrical tape, wip, purchased 
-* Headlamp, candidate Nitecore NU25 MCT UL, pending undecided <todo: consider, probably a good thing as it allows hands free work, nice to have >
-* Lantern, candidate Nitecore LR40, pending undecided <todo: consider, probably a good thing as it provides some whole room lighting, nice to have>
+* Headlamp, candidate Nitecore NU25 MCT UL, pending undecided <todo: consider, probably a good thing as it allows hands free work, nice to have, find other options, >
+* Lantern, candidate Nitecore LR40, pending undecided <todo: consider, probably a good thing as it provides some whole room lighting, nice to have, find other options >
 * Gov preparedness handbook, UK, online only, see below
 * Gov first aid handbook, UK online only, see below
 
-Grab bag - in a zip lock bag to keep dry and protected from the elements, need for quick evacuation, fire, flood, storm, ...
+Grab bag - in a zip lock bag to keep content dry and protected from the elements, need for quick evacuation, fire, flood, storm, ... 
 * Passport, 
 * Important documents, to find gov list of same, birth certificate, nhs number, national insurance number, bank details?, 
 * Cash, small notes, circa £50 - £100, or what ever can afforded to put asside for emergencies 
 * Coins, one pound coins, fifty pence coins, twenty pence coins, circa £5 - £10, 
 * <todo: consider, missing anything important, memorty stick with digital scans pdf's of passport, drivers licence and imporant docs? > 
+* <todo: consider, map zip lock bags IPX7? to upgrade advantage thicker material, or simply regular zip lock easily punctured but at least seal water resistant, >
 
 Bug out bag - home is no longer habitable and official services are overwhelmed ... or for a camping break fresh air and exercise. Max 20% of body weight, circa 30/40lb 14/18kg 
 * Tarp, cover 5 C's water proof
@@ -69,12 +70,12 @@ Bug out bag - home is no longer habitable and official services are overwhelmed 
 * Lighter, combustion device 5 C's, signalling 10 C's
 * Rations, sealed, fallback food
 * Medical kit, Mere, ?, self/first aid items 10 C's, pending, reuse home kit?
-* Rope, cordage 5 C's
-* Cord, cordage 5 C's
+* Rope, cordage 5 C's <todo: consider, climbing grade or overspeced for likely use case >
+* Cord, cordage 5 C's <todo: consider, what is the advantage of para cord over any other?>
 * Compass, navigation 10 C's, purchased
 * Whistle, signalling 10 C's <info: consider, not a pea whistle, >
 * Mirror, signalling 10 C's <todo: consider, Coghlan’s Survival, >
-* ? repair 10 C's
+* ?. repair 10 C's
 * Bed roll, cover 5 C's warmth, ground insulation, comfort, nice to have? dead weight?
 * Survival guide book, skills not tools, nice to have?
 * Portable electronics, Torch, signalling 10 C's small? chargable usb headlamp?
