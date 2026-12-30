@@ -117,7 +117,7 @@ Suppliers
 * Note. Paid varies according to phone provider. Ask provider for details.
 * Note. For Northern Ireland some numbers differ. <todo: consider, find delta, Common Travel Area (CTA)>
 * Note. For Republic of Ireland numbers differ. <todo: consider, find delta, Common Travel Area (CTA)>
-* Note. <todo: consider, emergency numbers for NL, BE, FR, ES, PT, as closest geographically to UK, although 112 covers dire life threatending, reject this idea, is this a bridge too far? >
+* Note. <todo: consider, emergency numbers for NL, BE, FR, ES, PT, as closest geographically to UK, although 112 covers dire life threatening, reject this idea, is this a bridge too far? >
 
 ## References
 
