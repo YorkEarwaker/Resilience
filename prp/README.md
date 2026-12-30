@@ -69,11 +69,11 @@ Bug out bag - home is no longer habitable and official services are overwhelmed 
 * Medical kit, Mere, ?, self/first aid items 10 C's, pending, reuse home kit?
 * Rope, cordage 5 C's
 * Cord, cordage 5 C's
-* Compase, navigation 10 C's
+* Compass, navigation 10 C's
 * Whistle, signalling 10 C's <info: consider, not a pea whistle, >
 * Mirror (polished metal?), signalling 10 C's
 * ? repair 10 C's
-* Bed roll, comfort nice to have? dead weight?
+* Bed roll, cover 5 C's warmth, ground insulation, comfort, nice to have? dead weight?
 * Survival guide book, skills not tools, nice to have?
 * Portable electronics, Torch, signalling 10 C's small? chargable usb headlamp?
 * Portable electronics, Solar pv, trickle, to charge mobile phone, torch, 
@@ -170,3 +170,9 @@ Gas cylinders - sizes, capacity hydrogen H2 vs natural gas LPG CH4?, propane, bu
 * Gas Types & Usage for HOTTAP [WS](https://support.joolca.com/hc/en-us/articles/360001488336-Gas-Types-Usage-for-HOTTAP), joolca
 * Gas Bottles and Cylinders [WS](https://www.flogas.co.uk/shop/category/all-cylinders), Flo Gas 
 * ...
+
+Compass - 
+* Suunto, [WS](https://www.suunto.com/), FL
+* Silva, [WS](https://silvasweden.uk/), SE
+* BCB International, [WS](https://bcbin.com/#gsc.tab=0), UK
+* others tbd
