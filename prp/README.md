@@ -86,6 +86,7 @@ Suppliers
 * Mere [WS](https://meresupplies.co.uk/), Medical supplies, 
 * Roberts, [WS](https://www.robertsradio.com), Crank dynamo solar radio, <info: consider, see home section above, this is a top of the range product, there are many other less expensive alternatives, >
 * EcoFlow, [WS](https://www.ecoflow.com/uk), Larger power banks, 
+* OS Maps, [WS](https://osmaps.com/), UK scale maps, romer scale 1:125 1:150, harvey scale 1:140
 * ...
 
 ## Output
