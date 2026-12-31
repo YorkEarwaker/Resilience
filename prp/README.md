@@ -175,7 +175,7 @@ Gas cylinders - sizes, capacity hydrogen H2 vs natural gas LPG CH4?, propane, bu
 * ...
 
 Compass - USGS 1:24k Europe; romer 1:25k 1:50k, harvey 1:40k
-* Suunto, [WS](https://www.suunto.com/), FL, ome FL?CN?
-* Silva, [WS](https://silvasweden.uk/), SE, ome CN, 
-* BCB International, [WS](https://bcbin.com/#gsc.tab=0), UK, reseller, manufacture ome ?
+* Suunto, [WS](https://www.suunto.com/), FI, oem FL?CN?
+* Silva, [WS](https://silvasweden.uk/), SE, oem CN, 
+* BCB International, [WS](https://bcbin.com/#gsc.tab=0), UK, reseller, manufacture oem ?
 * others tbd
