@@ -174,8 +174,8 @@ Gas cylinders - sizes, capacity hydrogen H2 vs natural gas LPG CH4?, propane, bu
 * Gas Bottles and Cylinders [WS](https://www.flogas.co.uk/shop/category/all-cylinders), Flo Gas 
 * ...
 
-Compass - USGS 1:24k Europe; romer 1:25k 1:50k, harvey 1:40k
-* Suunto, [WS](https://www.suunto.com/), FI, oem FL?CN?
+Compass - baseplate map centric, mirror terrain/sighting centric, USGS 1:24k Europe; romer 1:25k 1:50k, harvey 1:40k
+* Suunto, [WS](https://www.suunto.com/), FI, oem FI?CN?
 * Silva, [WS](https://silvasweden.uk/), SE, oem CN, 
 * BCB International, [WS](https://bcbin.com/#gsc.tab=0), UK, reseller, manufacture oem ?
 * others tbd
