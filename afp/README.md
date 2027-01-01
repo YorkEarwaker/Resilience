@@ -16,8 +16,13 @@ Objectives
 ## Status
 TODO
 * <todo: consider, survey foss/hoss existing external water spray system design solutions >
-* <todo: consider, foam based systems, >
+* <todo: consider, foam based systems, water based systems, >
 * <todo: consider, automatic activation, met office/fire marshall/fire brigade imminent danger warning, sensor detction C0 VOC's Particulate Matter, Three Thrities temperature above 30°C, wind over 30 km/h, and humidity below 30%>
+* <todo: consider, urban, roof, walls, pavement, multi occupancy flats/appartments, single home terraced and semi detached, gardens, ... >
+* <todo: consider, sub urban, roof, walls, decks, garden sheds, garages, gardens, ... >
+* <todo: consider, agricultural, barns, huts, stables, >
+* <todo: consider, commercial, warehouses, sheds, secondary structures, office buildings, ... >
+* <todo: consider, canopy, parks, green spaces, >
 
 DONE
 * <done: consider, intent to commit>
