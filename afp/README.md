@@ -14,6 +14,8 @@ Objectives
 ## Status
 TODO
 * <todo: consider, survey foss/hoss existing external water spray system design solutions >
+* <todo: consider, foam based systems, >
+* <todo: consider, automatic activation, met office/fire marshall/fire brigade imminent danger warning, sensor detction C0 VOC's Particulate Matter, Three Thrities temperature above 30°C, wind over 30 km/h, and humidity below 30%>
 
 DONE
 * <done: consider, intent to commit>
