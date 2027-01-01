@@ -10,6 +10,8 @@ Objectives
 * Reducing structure surround combustion riks
 * Fire suppression 
 * Combustion prevention
+* Reduction of insurance premiums
+* Firestorms and wilderness urban interfaces
 
 ## Status
 TODO
