@@ -2,6 +2,9 @@
 
 Fire suppression in the external area of a structure and surrounds, for example extingish wind distributed wildfire/urban fire/firestorm embers alighting on structure surfaces
 
+See also
+* Wireless sensor network, wsn, [GH](https://github.com/YorkEarwaker/Networks/tree/main/wln/wsn) infrared camera + gas + particulate matter, ground truth
+
 ## Notes
 
 Objectives
